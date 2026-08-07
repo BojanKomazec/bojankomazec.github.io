@@ -126,7 +126,47 @@
     font-size: 16px;
     line-height: 1.7;
     max-width: 46ch;
-    margin: 0 0 34px;
+    margin: 0 0 24px;
+  }
+
+  /* Core Focus & Tech Stack Styles */
+  .tech-block {
+    margin: 0 0 32px;
+    padding: 16px;
+    background: var(--bg-panel);
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    font-size: 14px;
+  }
+  .tech-block h2 {
+    font-family: var(--mono);
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--accent);
+    margin: 0 0 8px;
+  }
+  .tech-block h2:not(:first-child) {
+    margin-top: 14px;
+  }
+  .tech-block p {
+    color: #c3c9d1;
+    line-height: 1.5;
+    margin: 0 0 14px;
+  }
+  .tech-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .tag {
+    font-family: var(--mono);
+    font-size: 12px;
+    color: var(--text);
+    background: #1c2128;
+    border: 1px solid var(--line);
+    padding: 4px 10px;
+    border-radius: 4px;
   }
 
   .links{
@@ -278,6 +318,27 @@
           where tech and creative work can meet.
         </p>
 
+        <div class="tech-block">
+          <h2>Core Focus</h2>
+          <p>DevOps engineer specializing in Kubernetes platform operations, infrastructure-as-code, and production reliability.</p>
+
+          <h2>Tech Stack</h2>
+          <div class="tech-tags">
+            <span class="tag">AWS</span>
+            <span class="tag">Kubernetes</span>
+            <span class="tag">Terraform</span>
+            <span class="tag">GitHub Actions</span>
+            <span class="tag">Helm</span>
+            <span class="tag">Velero</span>
+            <span class="tag">Elasticsearch/Kibana</span>
+            <span class="tag">MongoDB (Percona)</span>
+            <span class="tag">Prometheus/Grafana</span>
+            <span class="tag">Karpenter</span>
+            <span class="tag">Docker</span>
+            <span class="tag">Claude Code</span>
+          </div>
+        </div>
+
         <div class="links">
           <a class="btn primary" href="https://tech-blog.bojankomazec.com" target="_blank" rel="noopener">
             <span class="prompt">$</span> open tech-blog
@@ -288,6 +349,8 @@
           <a class="btn" href="https://github.com/BojanKomazec" target="_blank" rel="noopener">
             <span class="prompt">$</span> open github
           </a>
+          <a class="btn" href="Bojan_Komazec_CV.pdf" download="Bojan_Komazec_CV.pdf">
+            <span class="prompt">$</span> download cv</a>
         </div>
 
         <div class="status-line">
